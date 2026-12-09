@@ -12,7 +12,7 @@ import {
   ArrowRight,
   MapPin,
 } from "lucide-react";
-import { useAppContext } from "@/context/AppContext";
+import { useAppContext } from "../../../context/AppContext";
 
 export default function RecruiterDashboard() {
   const { jobs, applications } = useAppContext();
